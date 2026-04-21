@@ -1,0 +1,6 @@
+@Rubis_BSIT3A_Minimal_API_HostAddress = http://localhost:5183
+
+GET {{Rubis_BSIT3A_Minimal_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
